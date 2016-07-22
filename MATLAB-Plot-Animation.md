@@ -17,7 +17,7 @@ set(gca,'nextplot','replacechildren');
 for ii = 1:length(t)
    plot(t(1:ii), a(1:ii));
    frame = getframe;
-   writeVideo(v,frame);
+   writeVideo(v, frame);
 end
 
 % clean up
