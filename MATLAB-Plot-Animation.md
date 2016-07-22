@@ -23,5 +23,3 @@ end
 % clean up
 close(v);
 ```
-
-close(v);
