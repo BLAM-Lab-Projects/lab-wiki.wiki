@@ -34,3 +34,31 @@ delete(listener);
 stop(session);
 delete(session);
 ```
+
+Dump for custom events/listeners (I'm having trouble with the MATLAB docs...)
+
+```
+% in TriggerAcquisition.m
+classdef TriggerAcquisition < handle
+    events
+      Acquire
+    end
+    methods
+        function trigger(obj)
+           notify(obj,'Acquire')
+        end
+    methods (static = true)
+        function doThisAtTrigger(src, event)
+            global_thing(:, 1) = event.TimeStamps;
+            global_thing(:, 2) = event.Data;
+        end
+    end
+end
+
+% in main
+% ... setup
+
+listener = addlistener(session, 'Acquire', TriggerAcquisition.doThisAtTrigger(src, event));
+
+```
+To be continued...
