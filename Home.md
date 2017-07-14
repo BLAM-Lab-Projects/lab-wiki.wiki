@@ -1,10 +1,10 @@
 Welcome to the lab-wiki wiki!
 
-##"How-to" categories:
+## "How-to" categories:
 * Technology
     * Connect to the lab printer (Windows, OSX)
     * Use television for presentations
-
+    * blamhub (lab server)
 * Running Experiments
     * Recruit a healthy subject
     * Recruit a patient
